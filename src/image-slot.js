@@ -4,11 +4,24 @@ class ImageSlot extends HTMLElement {
     this.attachShadow({ mode: 'open' });
   }
 
+  static get observedAttributes() {
+    return ['shape', 'color', 'label', 'placeholder'];
+  }
+
   connectedCallback() {
     this.render();
   }
 
+  attributeChangedCallback(name, oldValue, newValue) {
+    if (this.shadowRoot && oldValue !== newValue) {
+      this.render();
+    }
+  }
+
   render() {
+    if (this.shadowRoot) {
+      this.shadowRoot.innerHTML = '';
+    }
     const shape = this.getAttribute('shape') || 'rect';
     const color = this.getAttribute('color') || 'var(--accent, #8a5cc7)';
     const label = this.getAttribute('label') || this.getAttribute('placeholder') || '';
