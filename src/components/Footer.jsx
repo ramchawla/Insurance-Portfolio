@@ -41,7 +41,7 @@ export function Footer() {
           {/* Contact Form Column */}
           <div className="footer-contact">
             <h4>Get in touch</h4>
-            <form className="footer-form">
+            <form className="footer-form" onSubmit={(e) => e.preventDefault()}>
               <input
                 type="email"
                 placeholder="Your email"

@@ -575,9 +575,10 @@ section { padding: clamp(72px, 9vw, 120px) 0; position: relative; }
 .cta-content {
   text-align: center;
 }
-.cta h2 {
+.cta h2,
+.cta-heading {
   color: white;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 .cta-subtitle {
   color: rgba(255, 255, 255, 0.9);
@@ -602,12 +603,12 @@ section { padding: clamp(72px, 9vw, 120px) 0; position: relative; }
   color: var(--accent-deep);
   transform: translateY(-2px);
 }
-.cta .btn-outline {
+.cta .btn-ghost {
   background: transparent;
   color: white;
   border: 1.5px solid white;
 }
-.cta .btn-outline:hover {
+.cta .btn-ghost:hover {
   background: rgba(255, 255, 255, 0.1);
   border-color: white;
 }
