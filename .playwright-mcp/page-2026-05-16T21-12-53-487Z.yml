@@ -1,0 +1,14 @@
+- generic [ref=e3]:
+  - generic [ref=e4]: "[plugin:vite:import-analysis] Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension."
+  - generic [ref=e5]: /Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/src/utils/icons.js:2:308
+  - generic [ref=e6]: "1 | export const Icon = { 2 | sun: (p) => <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"1.8\" strokeLinecap=\"round\" strokeLinejoin=\"round\" {...p}><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41\"/></svg>, | ^ 3 | moon: (p) => <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"1.8\" strokeLinecap=\"round\" strokeLinejoin=\"round\" {...p}><path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/></svg>, 4 | arrow: (p) => <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"2\" strokeLinecap=\"round\" strokeLinejoin=\"round\" className=\"arrow\" {...p}><path d=\"M5 12h14M13 5l7 7-7 7\"/></svg>,"
+  - generic [ref=e7]: at TransformPluginContext._formatError (file:///Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41) at TransformPluginContext.error (file:///Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16) at TransformPluginContext.transform (file:///Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64259:14) at async PluginContainer.transform (file:///Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18) at async loadAndTransform (file:///Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27) at async viteTransformMiddleware (file:///Users/ramchawla/Desktop/Portfolio/Insurance-Portfolio/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24
+  - generic [ref=e8]:
+    - text: Click outside, press Esc key, or fix the code to dismiss.
+    - text: You can also disable this overlay by setting
+    - code [ref=e9]: server.hmr.overlay
+    - text: to
+    - code [ref=e10]: "false"
+    - text: in
+    - code [ref=e11]: vite.config.js
+    - text: .
