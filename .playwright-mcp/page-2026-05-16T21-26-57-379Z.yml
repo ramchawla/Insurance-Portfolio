@@ -1,0 +1,266 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "R Lavoie insurance" [ref=e6] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e7]: R
+        - text: Lavoie
+        - generic [ref=e8]: insurance
+      - generic [ref=e9]:
+        - generic [ref=e10] [cursor=pointer]: Products
+        - generic [ref=e11] [cursor=pointer]: Why me
+        - generic [ref=e12] [cursor=pointer]: How it works
+        - generic [ref=e13] [cursor=pointer]: About
+      - generic [ref=e14]:
+        - button "Toggle theme" [ref=e15] [cursor=pointer]:
+          - img [ref=e16]
+        - link "Schedule a call" [ref=e18] [cursor=pointer]:
+          - /url: "#cta"
+          - text: Schedule a call
+          - img [ref=e19]
+  - generic [ref=e21]:
+    - img
+    - img [ref=e22]
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e27]: Trusted since 2022 · ivari licensed advisor
+        - heading "Peace of mind, built on trust." [level=1] [ref=e28]:
+          - text: Peace of mind,
+          - text: built on trust.
+        - paragraph [ref=e29]: Personalized life insurance for Canadian families and individuals who actually care about their future — not the upsell.
+        - generic [ref=e30]:
+          - link "Schedule a free call" [ref=e31] [cursor=pointer]:
+            - /url: "#cta"
+            - text: Schedule a free call
+            - img [ref=e32]
+          - link "See how it works" [ref=e34] [cursor=pointer]:
+            - /url: "#how"
+        - generic [ref=e45]:
+          - strong [ref=e46]: 20+ families protected
+          - text: and counting
+      - generic [ref=e47]:
+        - generic [ref=e51] [cursor=pointer]: Drop hero family photo
+        - generic [ref=e55] [cursor=pointer]: Couple / candid photo
+        - generic [ref=e56]:
+          - img [ref=e58]
+          - generic [ref=e61]:
+            - strong [ref=e62]: ivari licensed
+            - text: life · critical illness
+  - generic [ref=e63]:
+    - img
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]: Why people stay
+          - heading "It's not just insurance. It's someone in your corner." [level=2] [ref=e68]:
+            - text: It's not just insurance.
+            - text: It's someone in your corner.
+        - paragraph [ref=e69]: You're choosing a person, not a policy. Here's what that actually looks like when life happens — and when it doesn't.
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]: "01"
+          - img [ref=e74]
+          - heading "Personal attention" [level=3] [ref=e76]
+          - paragraph [ref=e77]: You're not a quota. We listen first, recommend after — every conversation starts with your story.
+        - generic [ref=e78]:
+          - generic [ref=e79]: "02"
+          - img [ref=e81]
+          - heading "Always responsive" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Replies within 24 hours, every time. No phone tree, no chatbot — just a human who picks up.
+        - generic [ref=e85]:
+          - generic [ref=e86]: "03"
+          - img [ref=e88]
+          - heading "Budget-friendly" [level=3] [ref=e91]
+          - paragraph [ref=e92]: Plans that fit real budgets. I find what works for you — not what pads commission.
+        - generic [ref=e93]:
+          - generic [ref=e94]: "04"
+          - img [ref=e96]
+          - heading "In it for the long run" [level=3] [ref=e98]
+          - paragraph [ref=e99]: Long-term partnership, not a one-time sale. Your life shifts; so should your coverage.
+  - generic [ref=e100]:
+    - img
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e103]: What I offer
+        - heading "Four ways to stay covered." [level=2] [ref=e104]
+        - paragraph [ref=e105]: A full ivari product line — from term coverage to permanent universal life. We find what actually fits.
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - generic [ref=e108]: / A
+          - img [ref=e110]
+          - heading "Term Life Insurance" [level=3] [ref=e113]
+          - paragraph [ref=e114]: Affordable coverage for a fixed term. Ideal for young families, mortgages, and the years that need the most protection.
+          - list [ref=e115]:
+            - listitem [ref=e116]:
+              - img [ref=e118]
+              - text: 10, 20, or 30-year terms
+            - listitem [ref=e120]:
+              - img [ref=e122]
+              - text: Convertible to permanent coverage
+            - listitem [ref=e124]:
+              - img [ref=e126]
+              - text: Budget-friendly monthly premiums
+          - generic [ref=e128] [cursor=pointer]:
+            - text: Learn more
+            - img [ref=e129]
+        - generic [ref=e131]:
+          - generic [ref=e132]: / B
+          - img [ref=e134]
+          - heading "Universal Life" [level=3] [ref=e136]
+          - paragraph [ref=e137]: Permanent protection with a tax-advantaged investment component. Coverage that grows with you.
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - img [ref=e141]
+              - text: Lifetime coverage, locked-in rates
+            - listitem [ref=e143]:
+              - img [ref=e145]
+              - text: Tax-advantaged growth
+            - listitem [ref=e147]:
+              - img [ref=e149]
+              - text: Flexible premium and death benefit
+          - generic [ref=e151] [cursor=pointer]:
+            - text: Learn more
+            - img [ref=e152]
+        - generic [ref=e154]:
+          - generic [ref=e155]: / C
+          - img [ref=e157]
+          - heading "Critical Illness" [level=3] [ref=e160]
+          - paragraph [ref=e161]: A tax-free lump-sum if you're diagnosed with a covered condition. Recover without the financial weight.
+          - list [ref=e162]:
+            - listitem [ref=e163]:
+              - img [ref=e165]
+              - text: 25+ conditions covered
+            - listitem [ref=e167]:
+              - img [ref=e169]
+              - text: Tax-free benefit payout
+            - listitem [ref=e171]:
+              - img [ref=e173]
+              - text: Use the money however you need
+          - generic [ref=e175] [cursor=pointer]:
+            - text: Learn more
+            - img [ref=e176]
+        - generic [ref=e178]:
+          - generic [ref=e179]: / D
+          - img [ref=e181]
+          - heading "Simplified & Guaranteed Life" [level=3] [ref=e184]
+          - paragraph [ref=e185]: Easier approval for those who don't qualify for standard underwriting. No medical for many plans.
+          - list [ref=e186]:
+            - listitem [ref=e187]:
+              - img [ref=e189]
+              - text: No medical exam options
+            - listitem [ref=e191]:
+              - img [ref=e193]
+              - text: Fast approval
+            - listitem [ref=e195]:
+              - img [ref=e197]
+              - text: Coverage available across ages
+          - generic [ref=e199] [cursor=pointer]:
+            - text: Learn more
+            - img [ref=e200]
+  - generic [ref=e203]:
+    - generic [ref=e204]:
+      - generic [ref=e205]: How it works
+      - heading "Three steps. No surprises." [level=2] [ref=e206]
+    - generic [ref=e207]:
+      - generic [ref=e209]:
+        - generic [ref=e210]: "1"
+        - img [ref=e212]
+        - heading "Book a free call" [level=3] [ref=e214]
+        - paragraph [ref=e215]: A free 15-minute conversation. No commitment, no pressure — just listening.
+      - generic [ref=e216]:
+        - generic [ref=e217]: "2"
+        - img [ref=e219]
+        - heading "We map your needs" [level=3] [ref=e221]
+        - paragraph [ref=e222]: We talk through your life, your priorities, and your budget — then look at what fits.
+      - generic [ref=e223]:
+        - generic [ref=e224]: "3"
+        - img [ref=e226]
+        - heading "You stay protected" [level=3] [ref=e229]
+        - paragraph [ref=e230]: Get the coverage that matches your life. Adjust it as things change. I stay in your corner.
+  - generic [ref=e232]:
+    - generic [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e235]: In their words
+        - heading "What clients actually say." [level=2] [ref=e236]
+      - paragraph [ref=e237]: Real conversations, real follow-through. The same care after the policy starts as before.
+    - generic [ref=e238]:
+      - generic [ref=e239]:
+        - generic [ref=e243] [cursor=pointer]: Client photo
+        - generic [ref=e244]: ★★★★★
+        - paragraph [ref=e245]: "\"She actually called me back. Twice. That alone put her ahead of every other agent I talked to. Coverage that fit, no upsells.\""
+        - generic [ref=e246]:
+          - generic [ref=e247]: Sarah M.
+          - generic [ref=e248]: Small business owner
+      - generic [ref=e249]:
+        - generic [ref=e253] [cursor=pointer]: Client photo
+        - generic [ref=e254]: ★★★★★
+        - paragraph [ref=e255]: "\"We needed coverage in 48 hours before a family event. She made it happen — and explained every line of it.\""
+        - generic [ref=e256]:
+          - generic [ref=e257]: The Reyes Family
+          - generic [ref=e258]: Family of four
+      - generic [ref=e259]:
+        - generic [ref=e263] [cursor=pointer]: Client photo
+        - generic [ref=e264]: ★★★★★
+        - paragraph [ref=e265]: "\"Felt like talking to a friend who happens to know insurance inside out. Zero pressure, zero jargon.\""
+        - generic [ref=e266]:
+          - generic [ref=e267]: Daniel K.
+          - generic [ref=e268]: First-time buyer
+    - generic [ref=e269]:
+      - generic [ref=e270]:
+        - generic [ref=e271]: 20+
+        - generic [ref=e272]: Families protected
+      - generic [ref=e273]:
+        - generic [ref=e274]: 24h
+        - generic [ref=e275]: Response time, max
+      - generic [ref=e276]:
+        - generic [ref=e277]: "2022"
+        - generic [ref=e278]: Trusted since
+  - generic [ref=e280]:
+    - generic [ref=e281]:
+      - heading "Let's protect what matters" [level=2] [ref=e282]
+      - paragraph [ref=e283]: Schedule a call or send us an email. We're here to help.
+      - generic [ref=e284]:
+        - button "Schedule call" [ref=e285] [cursor=pointer]:
+          - img [ref=e286]
+          - text: Schedule call
+        - button "Send email" [ref=e288] [cursor=pointer]:
+          - img [ref=e289]
+          - text: Send email
+    - generic [ref=e294] [cursor=pointer]: Decorative image
+  - contentinfo [ref=e295]:
+    - generic [ref=e296]:
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - generic [ref=e299]:
+            - generic [ref=e300]: R
+            - generic [ref=e301]: Lavoie
+          - paragraph [ref=e302]: Making insurance simple and accessible
+          - generic [ref=e303]:
+            - link "Phone" [ref=e304] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e305]
+            - link "Email" [ref=e307] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e308]
+            - link "Social" [ref=e310] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e311]
+        - generic [ref=e313]:
+          - heading "Products" [level=4] [ref=e314]
+          - navigation [ref=e315]:
+            - link "Term Life Insurance" [ref=e316] [cursor=pointer]:
+              - /url: "#"
+            - link "Universal Life" [ref=e317] [cursor=pointer]:
+              - /url: "#"
+            - link "Critical Illness" [ref=e318] [cursor=pointer]:
+              - /url: "#"
+            - link "Simplified & Guaranteed Life" [ref=e319] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e320]:
+          - heading "Get in touch" [level=4] [ref=e321]
+          - generic [ref=e322]:
+            - textbox "Your email" [ref=e323]
+            - textbox "Your phone" [ref=e324]
+            - button "Send" [ref=e325] [cursor=pointer]
+          - paragraph [ref=e326]: We'll respond within 24 hours
+      - paragraph [ref=e328]: © 2026 Lavoie Insurance. All rights reserved.
